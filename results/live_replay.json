@@ -1,0 +1,204 @@
+{
+  "requests": 3658,
+  "wall_seconds": 338.4,
+  "statuses": {
+    "miss": 2447,
+    "hit-semantic": 818,
+    "hit-exact": 393
+  },
+  "overall_hit_rate": 0.3310552214324768,
+  "semantic_hit_rate": 0.22361946418808093,
+  "wrong_hits": 49,
+  "wrong_hit_rate_of_semantic_hits": 0.05990220048899755,
+  "wrong_hit_rate_of_traffic": 0.013395297977036633,
+  "latency_ms": {
+    "hit-exact": {
+      "p50": 1.4,
+      "p95": 3.0,
+      "mean": 1.6,
+      "n": 393
+    },
+    "hit-semantic": {
+      "p50": 7.3,
+      "p95": 11.8,
+      "mean": 7.7,
+      "n": 818
+    },
+    "miss": {
+      "p50": 133.6,
+      "p95": 140.7,
+      "mean": 135.4,
+      "n": 2447
+    }
+  },
+  "proxy_stats": {
+    "ledger": {
+      "requests": 3658,
+      "exact_hits": 393,
+      "semantic_hits": 818,
+      "misses": 2447,
+      "upstream_errors": 0,
+      "hit_rate": 0.3310552214324768,
+      "tokens_saved": 93107,
+      "usd_saved": 0.04514969999999992,
+      "usd_spent": 0.09398024999999981
+    },
+    "store": {
+      "entries": 2447,
+      "partitions": 1
+    },
+    "threshold": 0.92
+  },
+  "wrong_hit_examples": [
+    {
+      "query": "What language is used in Visual Basic? How does it compare to SQL?",
+      "query_cluster": "c68421",
+      "matched_tag": "68422:c68422",
+      "similarity": "0.9244"
+    },
+    {
+      "query": "How much does my dog weigh in kilograms if she why 6 lbs?",
+      "query_cluster": "c512743",
+      "matched_tag": "512744:c512744",
+      "similarity": "0.9551"
+    },
+    {
+      "query": "How do I import data into MySQL from excel files?",
+      "query_cluster": "c197586",
+      "matched_tag": "224414:c224414",
+      "similarity": "0.9361"
+    },
+    {
+      "query": "What are the causes of female infanticide in India?",
+      "query_cluster": "c171880",
+      "matched_tag": "171879:c171879",
+      "similarity": "0.9219"
+    },
+    {
+      "query": "What are the differences between a girl and a lady?",
+      "query_cluster": "c485128",
+      "matched_tag": "485129:c485129",
+      "similarity": "0.9485"
+    },
+    {
+      "query": "Do women like pubic hair on men?",
+      "query_cluster": "c412784",
+      "matched_tag": "412783:c412783",
+      "similarity": "0.9865"
+    },
+    {
+      "query": "What will be the salary of a IAS officer after seventh pay commission?",
+      "query_cluster": "c132835",
+      "matched_tag": "34566:c34566",
+      "similarity": "0.9417"
+    },
+    {
+      "query": "Why does he never text me first?",
+      "query_cluster": "c315501",
+      "matched_tag": "315502:c315502",
+      "similarity": "0.9794"
+    },
+    {
+      "query": "What language is used in Visual Basic? How does it compare to C++?",
+      "query_cluster": "c70364",
+      "matched_tag": "68422:c68422",
+      "similarity": "0.9498"
+    },
+    {
+      "query": "What material should I use to pass the C2180-377 exam?",
+      "query_cluster": "c239424",
+      "matched_tag": "96235:c96235",
+      "similarity": "0.9640"
+    },
+    {
+      "query": "What are the rules and regulations when visiting an inmate at Valdosta prison and how does it compare to prisons in Arizona?",
+      "query_cluster": "c47002",
+      "matched_tag": "27010:c27010",
+      "similarity": "0.9372"
+    },
+    {
+      "query": "What are the top differences between a Libertarian, Republican and Democrat?",
+      "query_cluster": "c232990",
+      "matched_tag": "232991:c232991",
+      "similarity": "0.9488"
+    },
+    {
+      "query": "What are the rules and regulations when visiting an inmate at Valdosta prison and how does it compare to prisons in Arizona?",
+      "query_cluster": "c47002",
+      "matched_tag": "27010:c27010",
+      "similarity": "0.9372"
+    },
+    {
+      "query": "What is the background of GST?",
+      "query_cluster": "c108062",
+      "matched_tag": "108063:c108063",
+      "similarity": "0.9272"
+    },
+    {
+      "query": "What is your reason to live?",
+      "query_cluster": "c292652",
+      "matched_tag": "97275:c161469",
+      "similarity": "0.9391"
+    },
+    {
+      "query": "What are some causes of the Adenomyosis (spongy uterus)?",
+      "query_cluster": "c438682",
+      "matched_tag": "182069:c182069",
+      "similarity": "0.9292"
+    },
+    {
+      "query": "How can I download a YouTube video in full 1080p HD?",
+      "query_cluster": "c527049",
+      "matched_tag": "527050:c527050",
+      "similarity": "0.9845"
+    },
+    {
+      "query": "Why does Quora remove questions?",
+      "query_cluster": "c98929",
+      "matched_tag": "122152:c122152",
+      "similarity": "0.9597"
+    },
+    {
+      "query": "What is it like to work with an executive recruiter?",
+      "query_cluster": "c392",
+      "matched_tag": "391:c391",
+      "similarity": "0.9605"
+    },
+    {
+      "query": "What is the difference between tomato sauce and tomato ketchup?",
+      "query_cluster": "c63445",
+      "matched_tag": "21084:c21084",
+      "similarity": "0.9626"
+    },
+    {
+      "query": "Do escorts ever fall in love with a client?",
+      "query_cluster": "c12459",
+      "matched_tag": "12460:c12460",
+      "similarity": "0.9246"
+    },
+    {
+      "query": "What are some disadvantages of the informal economy?",
+      "query_cluster": "c242537",
+      "matched_tag": "198666:c285917",
+      "similarity": "0.9597"
+    },
+    {
+      "query": "Can I learn guitar within 2 months?",
+      "query_cluster": "c437148",
+      "matched_tag": "368640:c368640",
+      "similarity": "0.9201"
+    },
+    {
+      "query": "Which is the best book of chemistry class 11 and 12?",
+      "query_cluster": "c268961",
+      "matched_tag": "34424:c34424",
+      "similarity": "0.9383"
+    },
+    {
+      "query": "What is the weather in Orlando like on June, and how does it differ from the weather in January?",
+      "query_cluster": "c3851",
+      "matched_tag": "70340:c70340",
+      "similarity": "0.9212"
+    }
+  ]
+}

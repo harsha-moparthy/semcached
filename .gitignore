@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+data/quora_duplicate_questions.tsv
+.pytest_cache/
